@@ -18,6 +18,8 @@ model = BigramModel(
     device
 )
 
+model.weights=checkpoint["weights"].to(device)
+
 # 入力
 prompt =input("プロンプトを入力 :")
 
